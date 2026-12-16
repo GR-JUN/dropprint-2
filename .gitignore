@@ -1,0 +1,6 @@
+node_modules/
+dist/
+config.json
+# 動作確認用のPDF（送り状などの個人情報を含むため入れない）
+*.pdf
+rendertest-*

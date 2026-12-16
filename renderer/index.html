@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<title>ドロッププリント2</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="titlebar">
+    <span>ドロッププリント2</span>
+  </header>
+
+  <main>
+    <div id="boxList" class="box-list"></div>
+    <button id="addBoxBtn" class="add-box-btn">＋ 追加</button>
+
+    <section class="history">
+      <h2>【印刷履歴】</h2>
+      <ul id="historyList"></ul>
+    </section>
+  </main>
+
+  <template id="boxTemplate">
+    <div class="box">
+      <div class="box-header">
+        <select class="box-printer"></select>
+        <button class="box-remove" type="button" title="このボックスを削除">×</button>
+      </div>
+      <div class="box-drop">
+        <div class="box-drop-icon">📄</div>
+        <div class="box-drop-text">PDFをドロップ</div>
+        <div class="box-drop-sub">(またはクリックして選択)</div>
+      </div>
+      <div class="box-status"></div>
+    </div>
+  </template>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
