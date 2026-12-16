@@ -1,0 +1,10 @@
+services:
+  builder:
+    build: .
+    volumes:
+      - .:/project
+      - dropprint_node_modules:/project/node_modules
+    working_dir: /project
+
+volumes:
+  dropprint_node_modules:

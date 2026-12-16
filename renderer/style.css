@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", "Yu Gothic UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f6;
+  color: #222;
+}
+
+.titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  font-weight: 600;
+}
+
+main {
+  padding: 16px;
+}
+
+.box-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-state {
+  padding: 24px 12px;
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  background: #fff;
+  border: 1px dashed #ccc;
+  border-radius: 10px;
+}
+
+.box {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.box-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.box-printer {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.box-test {
+  border: 1px solid #3b82f6;
+  background: #fff;
+  color: #3b82f6;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.box-test:hover {
+  background: #eaf3ff;
+}
+
+.box-remove {
+  border: none;
+  background: transparent;
+  color: #999;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+}
+
+.box-remove:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.box-drop {
+  border: 2px dashed #aaa;
+  border-radius: 8px;
+  padding: 24px 12px;
+  text-align: center;
+  cursor: pointer;
+  background: #fafafa;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.box-drop.drag-over {
+  background: #eaf3ff;
+  border-color: #3b82f6;
+}
+
+.box-drop-icon {
+  font-size: 28px;
+}
+
+.box-drop-text {
+  font-size: 14px;
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+.box-drop-sub {
+  font-size: 11px;
+  color: #777;
+  margin-top: 2px;
+}
+
+.box-status {
+  margin-top: 8px;
+  min-height: 18px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.box-status.success {
+  color: #16a34a;
+}
+
+.box-status.error {
+  color: #dc2626;
+}
+
+.add-box-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px dashed #999;
+  background: #fff;
+  border-radius: 8px;
+  color: #555;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-box-btn:hover {
+  background: #eee;
+}
+
+.history {
+  margin-top: 20px;
+}
+
+.history h2 {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+  color: #444;
+}
+
+.history li {
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+}

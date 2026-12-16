@@ -1,0 +1,40 @@
+{
+  "name": "dropprint-2",
+  "productName": "DropPrint2",
+  "version": "2.0.0",
+  "description": "複数のドロップ枠でそれぞれ別プリンタに自動印刷するツール",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64 && rm -rf dist/dropprint2 && mv dist/win-unpacked dist/dropprint2"
+  },
+  "dependencies": {
+    "@hyzyla/pdfium": "^2.1.13",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.dropprint2.app",
+    "productName": "DropPrint2",
+    "directories": {
+      "output": "dist"
+    },
+    "asar": false,
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": ["x64"]
+        }
+      ]
+    }
+  }
+}
